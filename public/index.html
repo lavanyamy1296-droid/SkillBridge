@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge | Career Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            <span>SkillBridge</span>
+        </div>
+
+        <p class="menu-label">MENU</p>
+
+        <nav>
+            <a class="nav-link active" href="#dashboard" data-page="dashboard">▦ Dashboard</a>
+            <a class="nav-link" href="#skills" data-page="skills">✧ My Skills</a>
+            <a class="nav-link" href="#careers" data-page="careers">◈ Career Paths</a>
+            <a class="nav-link" href="#roadmap" data-page="roadmap">▤ Learning Roadmap</a>
+            <a class="nav-link" href="#resume" data-page="resume">▧ Resume Builder</a>
+            <a class="nav-link" href="#interview" data-page="interview">◎ Interview Prep</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="upgrade">
+                <div class="upgrade-icon">✦</div>
+                <h3>Keep Growing!</h3>
+                <p>Every skill you learn brings you closer to your dream career.</p>
+            </div>
+            <button id="themeBtn" class="theme-btn">☾ Dark Mode</button>
+            <p class="profile">👤 Student Account<br><small>Free Plan</small></p>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome">YOUR CAREER COMPANION</p>
+                <h2 id="pageTitle">Dashboard</h2>
+            </div>
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="avatar">S</div>
+            </div>
+        </header>
+
+        <section id="dashboard" class="page active-page">
+
+            <div class="hero">
+                <div>
+                    <span class="hero-tag">✦ YOUR JOURNEY STARTS HERE</span>
+                    <h1>Build Skills.<br>Shape Your <span>Future.</span></h1>
+                    <p>Small steps today. Big achievements tomorrow.</p>
+                    <button class="primary-btn" onclick="showPage('roadmap')">Explore My Roadmap →</button>
+                </div>
+                <div class="hero-art">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="hero-circle">🚀</div>
+                    <div class="floating f-one">💡</div>
+                    <div class="floating f-two">🎯</div>
+                    <div class="floating f-three">⭐</div>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-icon purple">✧</div>
+                    <p>Skills Learning</p>
+                    <h2 id="skillCount">4</h2>
+                    <small>Keep improving</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">▤</div>
+                    <p>Goals Completed</p>
+                    <h2 id="completedCount">1</h2>
+                    <small>Great progress!</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">◈</div>
+                    <p>Career Paths</p>
+                    <h2>6</h2>
+                    <small>Opportunities to explore</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">♧</div>
+                    <p>Learning Streak</p>
+                    <h2>7 Days</h2>
+                    <small>Stay consistent!</small>
+                </div>
+            </div>
+
+            <div class="content-grid">
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>My Skill Progress</h3>
+                            <p>Track your technical growth</p>
+                        </div>
+                        <button class="text-btn" onclick="showPage('skills')">View All →</button>
+                    </div>
+                    <div id="skillBars"></div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Learning Goals</h3>
+                            <p>Your daily achievements</p>
+                        </div>
+                        <span class="badge">LIVE</span>
+                    </div>
+
+                    <div id="goalList"></div>
+
+                    <form id="goalForm" class="goal-form">
+                        <input id="goalInput" placeholder="Add a new goal..." required>
+                        <button type="submit">+</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="panel career-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Explore Career Opportunities</h3>
+                        <p>Discover careers that match your interests</p>
+                    </div>
+                    <button class="text-btn" onclick="showPage('careers')">Explore All →</button>
+                </div>
+                <div class="career-cards">
+                    <div class="career-card">
+                        <span>💻</span>
+                        <h3>Frontend Developer</h3>
+                        <p>Build beautiful and interactive websites.</p>
+                        <button onclick="showPage('roadmap')">View Roadmap →</button>
+                    </div>
+                    <div class="career-card">
+                        <span>🤖</span>
+                        <h3>AI / ML Engineer</h3>
+                        <p>Create intelligent systems using AI.</p>
+                        <button onclick="showPage('roadmap')">View Roadmap →</button>
+                    </div>
+                    <div class="career-card">
+                        <span>📊</span>
+                        <h3>Data Analyst</h3>
+                        <p>Transform data into useful insights.</p>
+                        <button onclick="showPage('roadmap')">View Roadmap →</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="skills" class="page">
+            <div class="section-intro">
+                <h2>My Skills ✨</h2>
+                <p>Understand your strengths and identify areas to improve.</p>
+            </div>
+            <div class="panel">
+                <h3>Technical Skill Assessment</h3>
+                <div id="allSkills"></div>
+            </div>
+            <div class="panel">
+                <h3>How to improve your skills?</h3>
+                <p class="muted">Practice regularly, build projects, solve coding problems and learn from real-world applications.</p>
+            </div>
+        </section>
+
+        <section id="careers" class="page">
+            <div class="section-intro">
+                <h2>Explore Career Paths 🚀</h2>
+                <p>Find a direction that matches your interests.</p>
+            </div>
+            <div class="career-cards large">
+                <div class="career-card"><span>💻</span><h3>Frontend Developer</h3><p>HTML, CSS, JavaScript and React.</p><button onclick="selectCareer('Frontend Developer')">Choose Career →</button></div>
+                <div class="career-card"><span>🤖</span><h3>AI / ML Engineer</h3><p>Python, machine learning and deep learning.</p><button onclick="selectCareer('AI / ML Engineer')">Choose Career →</button></div>
+                <div class="career-card"><span>📊</span><h3>Data Analyst</h3><p>SQL, Python, Excel and Power BI.</p><button onclick="selectCareer('Data Analyst')">Choose Career →</button></div>
+                <div class="career-card"><span>🔐</span><h3>Cybersecurity Analyst</h3><p>Networking, security and ethical hacking.</p><button onclick="selectCareer('Cybersecurity Analyst')">Choose Career →</button></div>
+                <div class="career-card"><span>📱</span><h3>App Developer</h3><p>React Native, Flutter and mobile design.</p><button onclick="selectCareer('App Developer')">Choose Career →</button></div>
+                <div class="career-card"><span>☁️</span><h3>Cloud Engineer</h3><p>Cloud infrastructure and DevOps.</p><button onclick="selectCareer('Cloud Engineer')">Choose Career →</button></div>
+            </div>
+        </section>
+
+        <section id="roadmap" class="page">
+            <div class="section-intro">
+                <h2>Learning Roadmap 📚</h2>
+                <p>A structured path to achieve your career goals.</p>
+            </div>
+            <div class="panel">
+                <h3 id="roadmapTitle">Frontend Developer Roadmap</h3>
+                <div class="roadmap">
+                    <div class="road-step done"><span>01</span><div><h3>HTML & CSS</h3><p>Learn web structure and styling.</p></div><b>Completed ✓</b></div>
+                    <div class="road-step"><span>02</span><div><h3>JavaScript</h3><p>Understand programming and interactivity.</p></div><b>In Progress</b></div>
+                    <div class="road-step"><span>03</span><div><h3>React</h3><p>Build modern frontend applications.</p></div><b>Upcoming</b></div>
+                    <div class="road-step"><span>04</span><div><h3>Projects</h3><p>Create real-world portfolio projects.</p></div><b>Upcoming</b></div>
+                    <div class="road-step"><span>05</span><div><h3>Interview Preparation</h3><p>Prepare for technical interviews.</p></div><b>Upcoming</b></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="page">
+            <div class="section-intro">
+                <h2>Resume Builder 📄</h2>
+                <p>Enter your details and create a simple professional resume.</p>
+            </div>
+            <div class="resume-layout">
+                <form id="resumeForm" class="panel resume-form">
+                    <label>Full Name</label>
+                    <input id="resumeName" placeholder="Your name" required>
+                    <label>Email</label>
+                    <input id="resumeEmail" type="email" placeholder="Your email">
+                    <label>Career Objective</label>
+                    <textarea id="resumeObjective" placeholder="Write your career objective"></textarea>
+                    <label>Skills</label>
+                    <textarea id="resumeSkills" placeholder="HTML, CSS, JavaScript..."></textarea>
+                    <label>Education</label>
+                    <textarea id="resumeEducation" placeholder="Your degree and college"></textarea>
+                    <button class="primary-btn" type="submit">Generate Resume →</button>
+                </form>
+                <div id="resumePreview" class="panel preview">
+                    <h2>Your Name</h2>
+                    <p>Your resume preview will appear here.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="interview" class="page">
+            <div class="section-intro">
+                <h2>Interview Preparation 🎯</h2>
+                <p>Test your knowledge with commonly asked interview questions.</p>
+            </div>
+            <div class="panel interview-panel">
+                <span class="badge">PRACTICE SESSION</span>
+                <h2 id="question">What is the difference between HTML and CSS?</h2>
+                <button class="primary-btn" id="answerBtn">Show Answer</button>
+                <p id="answer" class="answer"></p>
+                <button class="text-btn" id="nextQuestion">Next Question →</button>
+            </div>
+        </section>
+
+        <footer>© 2026 SkillBridge. Learn Today. Lead Tomorrow. 💜</footer>
+
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

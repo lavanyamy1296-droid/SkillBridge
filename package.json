@@ -1,0 +1,1 @@
+﻿{"name":"skillbridge","version":"1.0.0","description":"Career Development Platform","main":"server.js","scripts":{"start":"node server.js"}}
